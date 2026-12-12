@@ -1,1 +1,1 @@
-# AI-Vois-do-let-w-kosmicznych
+# AI-Vois-do-lot-w-kosmicznych
